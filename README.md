@@ -426,6 +426,7 @@ Si encuentras un dato desactualizado, abre un issue con la fuente.
 
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) — la lista en inglés de la que sale el [directorio ampliado](docs/directorio.md); licencia MIT.
 - [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) — lista en inglés con más de 40 proveedores; activa, con licencia MIT.
+- [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) — conjunto de datos en inglés de niveles gratuitos y créditos de prueba de APIs de LLM y de modelos afines (embeddings, voz, imagen, OCR); cada proveedor enlaza su documentación oficial y lleva fecha de comprobación; con API JSON y servidor MCP; licencia MIT.
 
 ### En español
 
