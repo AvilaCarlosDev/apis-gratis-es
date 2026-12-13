@@ -426,6 +426,7 @@ If you find an outdated fact, open an issue with the source.
 
 - [public-apis/public-apis](https://github.com/public-apis/public-apis) — the English list the [extended directory](docs/directorio.en.md) comes from; MIT-licensed.
 - [open-free-llm-api/awesome-freellm-apis](https://github.com/open-free-llm-api/awesome-freellm-apis) — an English list with more than 40 providers; active, MIT-licensed.
+- [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) — an English dataset of free tiers and trial credits for LLM and adjacent model APIs (embeddings, speech, image, OCR); each provider links its official docs and carries a check date; with a JSON API and an MCP server; MIT-licensed.
 
 ### In Spanish
 
