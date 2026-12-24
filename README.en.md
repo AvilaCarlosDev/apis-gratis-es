@@ -161,17 +161,17 @@ The following sections, up to "How we verify", cover the **AI** category: LLM pr
 ### [OpenRouter](https://openrouter.ai)
 
 - **Limits:** 20 requests/minute, 50/day, and up to 1,000/day with at least $10 of accumulated credit. ⚠️ Figures reconfirmed on 2026-09-17; on 2026-09-19 the [official limits page](https://openrouter.ai/docs/api-reference/limits) does not publish them in its HTML.
-- **Free models:** 🔎 22 text models with the `:free` suffix on 2026-09-19. Some of them:
+- **Free models:** 🔎 14 text models with the `:free` suffix on 2026-12-23. Some of them:
 
 | Model | Context |
 |---|---|
 | `google/gemma-4-31b-it:free` | 262 K |
 | `google/gemma-4-26b-a4b-it:free` | 262 K |
-| `nvidia/nemotron-3-super-120b-a12b:free` | 262 K |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1 M |
-| `poolside/laguna-s-2.1:free` | 262 K |
-| `cohere/north-mini-code:free` | 256 K (code) |
-| `liquid/lfm-2.5-2.6b:free` | 65 K |
+| `nvidia/nemotron-3.5-super-vl:free` | 1 M |
+| `z-ai/glm-5.3:free` | 1 M |
+| `prime-intellect/intellect-4:free` | 1 M |
+| `liquid/lfm-3-1.7b:free` | 262 K |
 
 Full, current list, no key needed:
 
@@ -179,7 +179,7 @@ Full, current list, no key needed:
 curl -s https://openrouter.ai/api/v1/models | jq -r '.data[] | select(.id | endswith(":free")) | .id'
 ```
 
-> The seven models this list used to show (Gemma 3 27B and 12B, Llama 3.3 70B, Llama 3.2 3B, Qwen 2.5 Coder 32B, Mistral 7B and DeepSeek R1) are **no longer free** on OpenRouter. On 2026-10-08 the check detected that `qwen/qwen3.8-27b` is gone too, so it was removed from the table.
+> The seven models this list used to show (Gemma 3 27B and 12B, Llama 3.3 70B, Llama 3.2 3B, Qwen 2.5 Coder 32B, Mistral 7B and DeepSeek R1) are **no longer free** on OpenRouter. On 2026-10-08 the check detected that `qwen/qwen3.8-27b` is gone too, so it was removed from the table. On 2026-12-23 `cohere/north-mini-code`, `liquid/lfm-2.5-2.6b`, `nvidia/nemotron-3-super-120b-a12b` and `poolside/laguna-s-2.1` were removed as well.
 
 ### [Google AI Studio](https://aistudio.google.com)
 
