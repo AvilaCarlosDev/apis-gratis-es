@@ -23,7 +23,7 @@ from datetime import date
 from pathlib import Path
 
 RUTA_DATOS = Path(__file__).resolve().parents[1] / "data" / "apis.json"
-USER_AGENT = "apis-gratis-es/0.1 (verificador del catálogo; +https://github.com/AvilaCarlosDev/apis-gratis-es)"
+USER_AGENT = "apis-gratis-es/0.1 (verificador del catalogo; +https://github.com/AvilaCarlosDev/apis-gratis-es)"
 ORIGEN_DE_PRUEBA = "https://demo.apis-gratis-es.example"
 
 CATEGORIAS = {"ia", "divisas-economia", "gobierno-datos-abiertos", "clima-geolocalizacion", "tienda-demo", "cultura-datos"}

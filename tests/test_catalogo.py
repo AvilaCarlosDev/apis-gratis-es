@@ -252,6 +252,11 @@ class Verificacion(unittest.TestCase):
         catalogo.verificar_entrada(entrada(), fetch)
         self.assertIn("apis-gratis-es", vistos[0]["User-Agent"])
 
+    def test_el_user_agent_es_ascii_para_no_romper_cabeceras_http(self):
+        # urllib codifica las cabeceras en latin-1; un `á` llega como byte inválido y algunos
+        # servidores (frankfurter.dev, datos.gob.ar) responden 403.
+        self.assertTrue(catalogo.USER_AGENT.isascii())
+
 
 class Actualizacion(unittest.TestCase):
     def test_actualizar_escribe_el_bloque_de_verificacion(self):
